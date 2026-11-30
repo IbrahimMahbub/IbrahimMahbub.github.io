@@ -1,15 +1,31 @@
-# Ibrahim Mahbub — portfolio
+# ibrahimmahbub.github.io
 
-Static site generated from `website-seo/`. Live at **https://ibrahimmahbub.github.io/**
+My portfolio. I'm Ibrahim, a service designer and developer based in Vantaa, Finland. I work on service design, process design and the tooling around AI-assisted software development.
 
-Do not edit these files by hand: change `website-seo/assets/data.js` (or the templates)
-and re-run `node _build/export-github-pages.mjs` from the `website-seo` folder.
+Live at https://ibrahimmahbub.github.io
 
-## Publish on GitHub Pages
-1. Create a **public** repository named `ibrahimmahbub.github.io` on GitHub.
-2. Upload everything in this folder to the repository root (including the hidden `.nojekyll` file):
-   - Web: *Add file → Upload files* and drag the folder contents in, then *Commit changes*.
-   - Or with git: `git init && git add . && git commit -m "Publish site" && git branch -M main && git remote add origin https://github.com/IbrahimMahbub/ibrahimmahbub.github.io.git && git push -u origin main`
-3. In the repo: *Settings → Pages → Build and deployment → Source: Deploy from a branch → main / (root) → Save*.
-4. After a minute the site is live at https://ibrahimmahbub.github.io/
-5. Add the site to Google Search Console and submit `https://ibrahimmahbub.github.io/sitemap.xml`.
+## About the site
+
+Plain HTML, CSS and vanilla JavaScript, no framework. Fonts come from Google Fonts. Everything else is in this repo.
+
+```
+index.html      home
+services/       service pages
+work/           case studies
+blog/           articles
+assets/         styles, script and images
+```
+
+To view it locally, run a static server from this folder:
+
+```
+python -m http.server 8000
+```
+
+and open http://localhost:8000.
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/ibrahim-mahbub/) · [Behance](https://www.behance.net/IbrahimMahbub) · [Dribbble](https://dribbble.com/IbrahimMahbub)
+
+© 2026 Kh Ibrahim Mahbub. Text, images and case studies are mine; please ask before reusing them.
