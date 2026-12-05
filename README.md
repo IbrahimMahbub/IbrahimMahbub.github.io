@@ -1,8 +1,8 @@
-# ibrahimmahbub.github.io
+# Ibrahim Mahbub — portfolio
 
 My portfolio. I'm Ibrahim, a service designer and developer based in Vantaa, Finland. I work on service design, process design and the tooling around AI-assisted software development.
 
-Live at https://ibrahimmahbub.github.io
+Live at https://ibrahimmahbub.com
 
 ## About the site
 
@@ -16,13 +16,13 @@ blog/           articles
 assets/         styles, script and images
 ```
 
-To view it locally, run a static server from this folder:
+To view it locally, run a static server from this folder (needs Node.js):
 
 ```
-python -m http.server 8000
+npx serve .
 ```
 
-and open http://localhost:8000.
+and open the address it prints.
 
 ## Contact
 
